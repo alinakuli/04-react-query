@@ -80,7 +80,6 @@ export default function App() {
       {isModalOpen && selectedMovie && (
         <MovieModal movie={selectedMovie} onClose={onClose} />
       )}
-       {data && <pre>{JSON.stringify(data, null, 2)}</pre>}
     </StrictMode>
   );
 }
